@@ -282,6 +282,93 @@
       "emptyTitle": "Nenhum patrimônio cadastrado",
       "emptyDescription": "Cadastre sua primeira conta, reserva ou investimento para iniciar sua máquina de capital.",
       "deleteAccountAria": "Excluir {name}"
+    },
+    "tabs": {
+      "label": "Seções de finanças",
+      "budget": "Orçamento do mês",
+      "assets": "Patrimônio"
+    },
+    "budget": {
+      "badge": "50/30/20",
+      "title": "Orçamento do mês",
+      "description": "Registre o que entra e o que sai por categoria e veja cada bloco contra a divisão 50/30/20.",
+      "month": {
+        "previous": "Mês anterior",
+        "next": "Próximo mês"
+      },
+      "loadError": {
+        "title": "Não foi possível carregar seu orçamento",
+        "description": "Confira se a migration do orçamento (supabase/migrations) foi executada e atualize a página."
+      },
+      "setup": {
+        "title": "Configure suas categorias",
+        "description": "Comece com as mesmas categorias e orçamentos da sua planilha Financial Control '27: Essenciais, Não essenciais, Investimentos e Receitas.",
+        "submit": "Usar minhas categorias de 2027"
+      },
+      "blocks": {
+        "essential": "Essenciais",
+        "non_essential": "Não essenciais",
+        "investment": "Investimentos",
+        "income": "Receitas"
+      },
+      "paymentMethods": {
+        "debit": "Débito / PIX",
+        "credit_card": "Cartão de crédito",
+        "food_voucher": "Vale alimentação",
+        "gas_voucher": "Vale combustível",
+        "cash": "Dinheiro"
+      },
+      "cards": {
+        "income": {
+          "label": "Receitas",
+          "expected": "Previsto: {value}",
+          "left": "Falta alocar: {value}"
+        },
+        "block": {
+          "budget": "Orçado {value}",
+          "goal": "Meta {value}",
+          "share": "{value} de {target}"
+        }
+      },
+      "form": {
+        "badge": "Novo lançamento",
+        "title": "Lançar gasto ou receita",
+        "description": "Escolha a categoria, como iFood para comida na rua, e digite o valor.",
+        "category": "Categoria",
+        "categoryPlaceholder": "Selecione uma categoria",
+        "amount": "Valor",
+        "amountPlaceholder": "Ex: 25,90 ou 10 + 15,50",
+        "date": "Data",
+        "paymentMethod": "Pago com",
+        "note": "Observação (opcional)",
+        "notePlaceholder": "Ex: almoço com o time",
+        "submit": "Salvar lançamento",
+        "submitting": "Salvando...",
+        "success": "Lançamento salvo.",
+        "hint": "Pagamentos com vale ficam registrados, mas não contam contra a renda em dinheiro, igual à planilha.",
+        "errors": {
+          "category": "Escolha uma categoria.",
+          "amount": "Digite um valor válido, como 25,90 ou 10 + 15.",
+          "date": "Escolha uma data válida.",
+          "session": "Sua sessão expirou. Faça login novamente.",
+          "generic": "Não foi possível salvar esse lançamento agora."
+        }
+      },
+      "categories": {
+        "title": "Categorias no mês",
+        "description": "Gasto de cada categoria contra o orçamento. Vermelho = passou do orçamento.",
+        "ofBudget": "de {value}",
+        "noBudget": "Sem orçamento definido",
+        "voucher": "{value} no vale"
+      },
+      "entries": {
+        "title": "Lançamentos",
+        "description": "{count, plural, =0 {Nada lançado neste mês} one {# lançamento neste mês} other {# lançamentos neste mês}}",
+        "emptyTitle": "Nenhum lançamento ainda",
+        "emptyDescription": "Lance o primeiro gasto ou receita do mês.",
+        "unknownCategory": "Categoria desconhecida",
+        "deleteAria": "Excluir lançamento de {name}"
+      }
     }
   },
   "NotFound": {

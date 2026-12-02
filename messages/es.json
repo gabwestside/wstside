@@ -282,6 +282,93 @@
       "emptyTitle": "Ningún patrimonio registrado",
       "emptyDescription": "Registra tu primera cuenta, reserva o inversión para iniciar tu máquina de capital.",
       "deleteAccountAria": "Eliminar {name}"
+    },
+    "tabs": {
+      "label": "Secciones de finanzas",
+      "budget": "Presupuesto del mes",
+      "assets": "Patrimonio"
+    },
+    "budget": {
+      "badge": "50/30/20",
+      "title": "Presupuesto del mes",
+      "description": "Registra lo que entra y sale por categoría y compara cada bloque con la división 50/30/20.",
+      "month": {
+        "previous": "Mes anterior",
+        "next": "Mes siguiente"
+      },
+      "loadError": {
+        "title": "No pudimos cargar tu presupuesto",
+        "description": "Verifica que la migración del presupuesto (supabase/migrations) se haya ejecutado y actualiza la página."
+      },
+      "setup": {
+        "title": "Configura tus categorías",
+        "description": "Empieza con las mismas categorías y presupuestos de tu hoja Financial Control '27: Esenciales, No esenciales, Inversiones e Ingresos.",
+        "submit": "Usar mis categorías de 2027"
+      },
+      "blocks": {
+        "essential": "Esenciales",
+        "non_essential": "No esenciales",
+        "investment": "Inversiones",
+        "income": "Ingresos"
+      },
+      "paymentMethods": {
+        "debit": "Débito / PIX",
+        "credit_card": "Tarjeta de crédito",
+        "food_voucher": "Vale de comida",
+        "gas_voucher": "Vale de combustible",
+        "cash": "Efectivo"
+      },
+      "cards": {
+        "income": {
+          "label": "Ingresos",
+          "expected": "Previsto: {value}",
+          "left": "Por asignar: {value}"
+        },
+        "block": {
+          "budget": "Presupuesto {value}",
+          "goal": "Meta {value}",
+          "share": "{value} de {target}"
+        }
+      },
+      "form": {
+        "badge": "Nuevo registro",
+        "title": "Registrar gasto o ingreso",
+        "description": "Elige la categoría, como iFood para comer fuera, y escribe el valor.",
+        "category": "Categoría",
+        "categoryPlaceholder": "Selecciona una categoría",
+        "amount": "Valor",
+        "amountPlaceholder": "Ej: 25,90 o 10 + 15,50",
+        "date": "Fecha",
+        "paymentMethod": "Pagado con",
+        "note": "Nota (opcional)",
+        "notePlaceholder": "Ej: almuerzo con el equipo",
+        "submit": "Guardar registro",
+        "submitting": "Guardando...",
+        "success": "Registro guardado.",
+        "hint": "Los pagos con vale se registran, pero no cuentan contra el ingreso en efectivo, igual que en la hoja.",
+        "errors": {
+          "category": "Elige una categoría.",
+          "amount": "Escribe un valor válido, como 25,90 o 10 + 15.",
+          "date": "Elige una fecha válida.",
+          "session": "Tu sesión expiró. Inicia sesión de nuevo.",
+          "generic": "No pudimos guardar este registro ahora."
+        }
+      },
+      "categories": {
+        "title": "Categorías del mes",
+        "description": "Gasto de cada categoría frente a su presupuesto. Rojo = pasó del presupuesto.",
+        "ofBudget": "de {value}",
+        "noBudget": "Sin presupuesto",
+        "voucher": "{value} en vales"
+      },
+      "entries": {
+        "title": "Registros",
+        "description": "{count, plural, =0 {Nada registrado este mes} one {# registro este mes} other {# registros este mes}}",
+        "emptyTitle": "Aún no hay registros",
+        "emptyDescription": "Registra el primer gasto o ingreso del mes.",
+        "unknownCategory": "Categoría desconocida",
+        "deleteAria": "Eliminar registro de {name}"
+      }
     }
   },
   "NotFound": {
