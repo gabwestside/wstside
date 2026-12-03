@@ -282,6 +282,93 @@
       "emptyTitle": "暂无已登记资产",
       "emptyDescription": "登记你的第一个账户、储备金或投资，开始建立你的资本机器。",
       "deleteAccountAria": "删除 {name}"
+    },
+    "tabs": {
+      "label": "财务分区",
+      "budget": "月度预算",
+      "assets": "资产"
+    },
+    "budget": {
+      "badge": "50/30/20",
+      "title": "月度预算",
+      "description": "按分类记录收入和支出，并对照 50/30/20 比例查看每个板块。",
+      "month": {
+        "previous": "上个月",
+        "next": "下个月"
+      },
+      "loadError": {
+        "title": "无法加载你的预算",
+        "description": "请确认已运行预算迁移（supabase/migrations），然后刷新页面。"
+      },
+      "setup": {
+        "title": "设置你的分类",
+        "description": "使用与 Financial Control '27 表格相同的分类和预算：必要支出、非必要支出、投资和收入。",
+        "submit": "使用我的 2027 分类"
+      },
+      "blocks": {
+        "essential": "必要支出",
+        "non_essential": "非必要支出",
+        "investment": "投资",
+        "income": "收入"
+      },
+      "paymentMethods": {
+        "debit": "借记 / PIX",
+        "credit_card": "信用卡",
+        "food_voucher": "餐券",
+        "gas_voucher": "油券",
+        "cash": "现金"
+      },
+      "cards": {
+        "income": {
+          "label": "收入",
+          "expected": "预计：{value}",
+          "left": "待分配：{value}"
+        },
+        "block": {
+          "budget": "预算 {value}",
+          "goal": "目标 {value}",
+          "share": "{value} / {target}"
+        }
+      },
+      "form": {
+        "badge": "新记录",
+        "title": "记一笔",
+        "description": "选择分类（例如在外就餐选 iFood），然后输入金额。",
+        "category": "分类",
+        "categoryPlaceholder": "选择分类",
+        "amount": "金额",
+        "amountPlaceholder": "例如：25,90 或 10 + 15,50",
+        "date": "日期",
+        "paymentMethod": "支付方式",
+        "note": "备注（可选）",
+        "notePlaceholder": "例如：和同事吃午饭",
+        "submit": "保存记录",
+        "submitting": "保存中...",
+        "success": "记录已保存。",
+        "hint": "券类支付会被记录，但不计入现金收入，和表格一致。",
+        "errors": {
+          "category": "请选择分类。",
+          "amount": "请输入有效金额，例如 25,90 或 10 + 15。",
+          "date": "请选择有效日期。",
+          "session": "会话已过期，请重新登录。",
+          "generic": "暂时无法保存这条记录。"
+        }
+      },
+      "categories": {
+        "title": "本月分类",
+        "description": "各分类支出与预算对比。红色表示超出预算。",
+        "ofBudget": "预算 {value}",
+        "noBudget": "未设置预算",
+        "voucher": "券支付 {value}"
+      },
+      "entries": {
+        "title": "记录",
+        "description": "{count, plural, =0 {本月暂无记录} other {本月 # 条记录}}",
+        "emptyTitle": "还没有记录",
+        "emptyDescription": "记录本月第一笔支出或收入。",
+        "unknownCategory": "未知分类",
+        "deleteAria": "删除 {name} 记录"
+      }
     }
   },
   "NotFound": {

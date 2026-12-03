@@ -282,6 +282,93 @@
       "emptyTitle": "No assets registered",
       "emptyDescription": "Register your first account, reserve or investment to start your capital machine.",
       "deleteAccountAria": "Delete {name}"
+    },
+    "tabs": {
+      "label": "Finance sections",
+      "budget": "Monthly budget",
+      "assets": "Assets"
+    },
+    "budget": {
+      "badge": "50/30/20",
+      "title": "Monthly budget",
+      "description": "Log what comes in and goes out by category and see each block against the 50/30/20 split.",
+      "month": {
+        "previous": "Previous month",
+        "next": "Next month"
+      },
+      "loadError": {
+        "title": "We couldn't load your budget",
+        "description": "Check that the budget migration (supabase/migrations) was run, then refresh the page."
+      },
+      "setup": {
+        "title": "Set up your categories",
+        "description": "Start with the same categories and budgets as your Financial Control '27 spreadsheet: Essentials, Non-Essentials, Investments and Income.",
+        "submit": "Use my 2027 categories"
+      },
+      "blocks": {
+        "essential": "Essentials",
+        "non_essential": "Non-Essentials",
+        "investment": "Investments",
+        "income": "Income"
+      },
+      "paymentMethods": {
+        "debit": "Debit / PIX",
+        "credit_card": "Credit card",
+        "food_voucher": "Food voucher",
+        "gas_voucher": "Gas voucher",
+        "cash": "Cash"
+      },
+      "cards": {
+        "income": {
+          "label": "Income",
+          "expected": "Expected: {value}",
+          "left": "Left to allocate: {value}"
+        },
+        "block": {
+          "budget": "Budget {value}",
+          "goal": "Goal {value}",
+          "share": "{value} of {target}"
+        }
+      },
+      "form": {
+        "badge": "New entry",
+        "title": "Log an entry",
+        "description": "Pick a category, like iFood for food out, and type the amount.",
+        "category": "Category",
+        "categoryPlaceholder": "Select a category",
+        "amount": "Amount",
+        "amountPlaceholder": "Ex: 25,90 or 10 + 15,50",
+        "date": "Date",
+        "paymentMethod": "Paid with",
+        "note": "Note (optional)",
+        "notePlaceholder": "Ex: lunch with the team",
+        "submit": "Save entry",
+        "submitting": "Saving...",
+        "success": "Entry saved.",
+        "hint": "Voucher payments are tracked but do not count against your cash income, just like the spreadsheet.",
+        "errors": {
+          "category": "Choose a category.",
+          "amount": "Type a valid amount, like 25,90 or 10 + 15.",
+          "date": "Choose a valid date.",
+          "session": "Your session expired. Sign in again.",
+          "generic": "We couldn't save this entry right now."
+        }
+      },
+      "categories": {
+        "title": "Categories this month",
+        "description": "Spent against each category budget. Red means over budget.",
+        "ofBudget": "of {value}",
+        "noBudget": "No budget set",
+        "voucher": "{value} on vouchers"
+      },
+      "entries": {
+        "title": "Entries",
+        "description": "{count, plural, =0 {Nothing logged this month} one {# entry this month} other {# entries this month}}",
+        "emptyTitle": "No entries yet",
+        "emptyDescription": "Log your first expense or income for this month.",
+        "unknownCategory": "Unknown category",
+        "deleteAria": "Delete {name} entry"
+      }
     }
   },
   "NotFound": {

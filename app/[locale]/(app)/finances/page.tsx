@@ -10,6 +10,7 @@ import { getTranslations } from 'next-intl/server'
 import { connection } from 'next/server'
 
 import { FinancialAccountForm } from '@/components/finances/financial-account-form'
+import { FinancesTabs } from '@/components/finances/finances-tabs'
 import {
   FinancialAccountsList,
   type FinancialAccount,
@@ -92,6 +93,8 @@ export default async function FinancesPage({ params }: FinancesPageProps) {
 
   return (
     <div className='space-y-6'>
+      <FinancesTabs active='assets' />
+
       <section className='flex flex-col justify-between gap-4 lg:flex-row lg:items-end'>
         <div className='space-y-2'>
           <Badge className='rounded-full border ws-border ws-primary-soft px-3 py-1 hover:bg-[var(--ws-primary-soft)]'>
