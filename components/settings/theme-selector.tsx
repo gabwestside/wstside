@@ -3,19 +3,22 @@
 import { CheckCircle2, Palette } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { useTheme } from 'next-themes'
-import { useEffect, useState } from 'react'
+import { useSyncExternalStore } from 'react'
 
 import { WSTSIDE_THEMES } from '@/lib/themes'
 import { cn } from '@/lib/utils'
 
+const noopSubscribe = () => () => {}
+
 export function ThemeSelector() {
   const { theme, setTheme } = useTheme()
-  const [mounted, setMounted] = useState(false)
+  // `true` on the client, `false` during SSR/hydration — avoids theme mismatch.
+  const mounted = useSyncExternalStore(
+    noopSubscribe,
+    () => true,
+    () => false,
+  )
   const t = useTranslations('Themes')
-
-  useEffect(() => {
-    setMounted(true)
-  }, [])
 
   if (!mounted) {
     return (
