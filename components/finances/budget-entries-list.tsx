@@ -51,7 +51,7 @@ export async function BudgetEntriesList({ entries, categories }: BudgetEntriesLi
             <p className='mt-2 text-sm leading-6 ws-muted'>{t('emptyDescription')}</p>
           </div>
         ) : (
-          <div className='grid gap-2'>
+          <div className='grid max-h-[32rem] gap-2 overflow-y-auto pr-1'>
             {entries.map((entry) => {
               const category = byId.get(entry.category_id)
               const isIncome = category?.block === 'income'

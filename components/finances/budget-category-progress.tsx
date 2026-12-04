@@ -8,6 +8,7 @@ import {
   CardTitle,
 } from '@/components/ui/card'
 import { BLOCK_COLORS } from '@/components/finances/budget-block-cards'
+import { BudgetCategoryAccordion } from '@/components/finances/budget-category-accordion'
 import { type BudgetSummary, type SpendingBlock } from '@/lib/finances/budget'
 import { cn } from '@/lib/utils'
 
@@ -25,26 +26,24 @@ export async function BudgetCategoryProgress({ summary }: BudgetCategoryProgress
   const blocks: SpendingBlock[] = ['essential', 'non_essential', 'investment']
 
   return (
-    <Card className='rounded-[2rem] border ws-border ws-surface shadow-xl'>
-      <CardHeader>
+    <Card className='flex h-[36rem] flex-col rounded-[2rem] border ws-border ws-surface shadow-xl xl:h-full'>
+      <CardHeader className='shrink-0'>
         <CardTitle className='text-2xl font-black ws-heading'>{t('title')}</CardTitle>
         <CardDescription className='ws-muted'>{t('description')}</CardDescription>
       </CardHeader>
 
-      <CardContent className='space-y-6'>
-        {blocks.map((block) => {
+      <CardContent className='flex min-h-0 flex-1 flex-col'>
+        <BudgetCategoryAccordion
+          sections={blocks.map((block) => {
           const color = BLOCK_COLORS[block]
-          const items = summary.blocks[block].categories
+          const { categories: items, spent, budget } = summary.blocks[block]
 
-          return (
-            <div key={block} className='space-y-3'>
-              <div className='flex items-center gap-2'>
-                <span className='size-2.5 rounded-full' style={{ background: color }} />
-                <p className='text-xs font-black uppercase tracking-wide' style={{ color }}>
-                  {tBlocks(block)}
-                </p>
-              </div>
-
+          return {
+            key: block,
+            label: tBlocks(block),
+            color,
+            summary: `${currency.format(spent)} / ${currency.format(budget)}`,
+            content: (
               <div className='grid gap-2 sm:grid-cols-2'>
                 {items.map((item) => {
                   const hasBudget = item.monthly_budget > 0
@@ -64,7 +63,7 @@ export async function BudgetCategoryProgress({ summary }: BudgetCategoryProgress
                         'rounded-2xl border ws-border p-3',
                         over
                           ? 'bg-[color-mix(in_srgb,var(--ws-danger)_8%,transparent)]'
-                          : 'ws-surface-muted',
+                          : 'ws-surface',
                       )}
                     >
                       <div className='flex items-baseline justify-between gap-2'>
@@ -106,9 +105,10 @@ export async function BudgetCategoryProgress({ summary }: BudgetCategoryProgress
                   )
                 })}
               </div>
-            </div>
-          )
-        })}
+            ),
+          }
+          })}
+        />
       </CardContent>
     </Card>
   )

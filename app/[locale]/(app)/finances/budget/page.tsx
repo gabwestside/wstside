@@ -105,7 +105,7 @@ export default async function BudgetPage({ params, searchParams }: BudgetPagePro
       ) : (
         <>
           {/* Mobile: quick entry first. Desktop: cards on top, form + categories side by side. */}
-          <div className='grid gap-4 xl:grid-cols-[0.8fr_1.2fr] xl:items-start'>
+          <div className='grid gap-4 xl:grid-cols-[0.8fr_1.2fr]'>
             <div className='order-2 xl:order-1 xl:col-span-2'>
               <BudgetBlockCards summary={summary} />
             </div>
@@ -117,8 +117,11 @@ export default async function BudgetPage({ params, searchParams }: BudgetPagePro
               />
             </div>
 
-            <div className='order-3'>
-              <BudgetCategoryProgress summary={summary} />
+            {/* On desktop the form sets the row height; categories fill it and scroll inside. */}
+            <div className='order-3 xl:relative'>
+              <div className='xl:absolute xl:inset-0'>
+                <BudgetCategoryProgress summary={summary} />
+              </div>
             </div>
           </div>
 
