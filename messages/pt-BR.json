@@ -390,6 +390,8 @@
     "continueStep": "Continuar"
   },
   "Sidebar": {
+    "collapse": "Recolher menu",
+    "expand": "Expandir menu",
     "v1Title": "V1 em progresso",
     "v1Description": "Login, dashboard, finanças e rotina."
   },
