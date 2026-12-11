@@ -390,6 +390,8 @@
     "continueStep": "继续"
   },
   "Sidebar": {
+    "collapse": "收起侧边栏",
+    "expand": "展开侧边栏",
     "v1Title": "V1 开发中",
     "v1Description": "登录、仪表盘、财务和日程。"
   },

@@ -21,7 +21,7 @@ export function AppShell({ children, user }: AppShellProps) {
     <div className='min-h-svh ws-app-bg'>
       <AppSidebar user={user} />
 
-      <div className='lg:pl-72'>
+      <div className='transition-[padding] duration-300 ease-out motion-reduce:transition-none lg:pl-72 lg:sidebar-collapsed:pl-20'>
         <main className='mx-auto min-h-svh w-full max-w-7xl px-4 pb-28 pt-5 sm:px-6 lg:px-8 lg:pb-10 lg:pt-8'>
           {children}
         </main>

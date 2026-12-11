@@ -307,10 +307,10 @@ export function MenuSkeleton() {
 export function AppShellSkeleton() {
   return (
     <div className='min-h-svh ws-app-bg' aria-busy='true'>
-      <aside className='fixed inset-y-0 left-0 z-40 hidden w-72 border-r ws-sidebar ws-border px-5 py-6 shadow-2xl backdrop-blur-xl lg:flex lg:flex-col'>
-        <div className='flex items-center gap-3 px-2'>
-          <Skeleton className='size-11 rounded-2xl' />
-          <div className='space-y-2'>
+      <aside className='fixed inset-y-0 left-0 z-40 hidden w-72 sidebar-collapsed:w-20 border-r ws-sidebar ws-border px-5 sidebar-collapsed:px-4 py-6 shadow-2xl backdrop-blur-xl lg:flex lg:flex-col'>
+        <div className='flex items-center gap-3 px-2 sidebar-collapsed:px-0.5'>
+          <Skeleton className='size-11 shrink-0 rounded-2xl' />
+          <div className='space-y-2 sidebar-collapsed:hidden'>
             <Skeleton className='h-4 w-24' />
             <Skeleton className='h-3 w-32' />
           </div>
@@ -327,7 +327,7 @@ export function AppShellSkeleton() {
         <Skeleton className='mt-auto h-20 w-full rounded-[1.75rem]' />
       </aside>
 
-      <div className='lg:pl-72'>
+      <div className='lg:pl-72 lg:sidebar-collapsed:pl-20'>
         <main className='mx-auto min-h-svh w-full max-w-7xl px-4 pb-28 pt-5 sm:px-6 lg:px-8 lg:pb-10 lg:pt-8'>
           <PageSkeleton />
         </main>
